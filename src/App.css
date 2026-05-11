@@ -1,0 +1,132 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f0f13;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+/* CONTADOR */
+.contador-section {
+  background: #1a1a24;
+  border: 1px solid #2a2a3a;
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.contador-titulo {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #a78bfa, #7c3aed);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 1.2rem;
+}
+
+.contador-btns {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.contador-btns button {
+  background: #7c3aed;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.contador-btns button:hover { background: #6d28d9; }
+
+.contador-btns button:last-child {
+  background: #2a2a3a;
+  border: 1px solid #444;
+  color: #aaa;
+}
+
+.contador-btns button:last-child:hover { background: #333345; }
+
+/* CARDS */
+.cards-grid {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.tech-card {
+  background: #1a1a24;
+  border: 1px solid #2a2a3a;
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.tech-card:hover {
+  transform: translateY(-5px);
+  border-color: #7c3aed;
+}
+
+.card-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #f0f0f0;
+}
+
+.card-img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+
+.card-desc {
+  font-size: 0.88rem;
+  color: #888;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.nombre-input {
+  margin-bottom: 1.2rem;
+}
+
+.nombre-input input {
+  background: #12121a;
+  border: 1px solid #2a2a3a;
+  border-radius: 8px;
+  color: #f0f0f0;
+  padding: 0.55rem 1rem;
+  font-size: 0.95rem;
+  width: 260px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.nombre-input input:focus {
+  border-color: #7c3aed;
+}
+
+.nombre-input input::placeholder {
+  color: #444;
+}
+.card-btn:hover { background: #6d28d9; }
